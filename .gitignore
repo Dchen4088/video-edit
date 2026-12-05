@@ -1,0 +1,11 @@
+# media and renders stay local
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.m4a
+*.trf
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

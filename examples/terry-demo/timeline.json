@@ -1,0 +1,247 @@
+{
+  "title": "Terry Demo House · 策划时间轴",
+  "subtitle": "拿到 raw 素材后的完整方案（按 v8 成片回填）· 90 s · 16:9 · 44 镜 · Yours to Own 120 BPM",
+  "duration": 90,
+  "video": null,
+  "mood_line": "安静的高级感：温暖、明亮、精致不浮夸——像秋天早上走进一个已经准备好的家",
+  "grade_line": "白墙中性 0.86 · 黑色真黑 · 橡木/黄铜暖 · 红枫橙红 · 草地鲜绿 · 天空和窗外有层次 · 不过曝",
+  "sections": [
+    {
+      "name": "钩子",
+      "start": 0,
+      "end": 7,
+      "color": "#c2410c",
+      "purpose": "用最美的细节抓人",
+      "emotion": "好奇 · 温暖",
+      "grade": "暖、暗部深、焦外柔；串灯保留暖光",
+      "energy": 2,
+      "cover": 1
+    },
+    {
+      "name": "外观",
+      "start": 7,
+      "end": 24,
+      "color": "#b91c1c",
+      "purpose": "房子亮相，建立社区感",
+      "emotion": "期待 · 自豪",
+      "grade": "对比最强；红枫橙红、黑窗框沉、草地鲜绿、天空有层次",
+      "energy": 3,
+      "cover": 5
+    },
+    {
+      "name": "主空间",
+      "start": 24,
+      "end": 51,
+      "color": "#1d4ed8",
+      "purpose": "明亮开阔的生活场景",
+      "emotion": "开阔 · 舒展",
+      "grade": "最亮最通透；白墙中性、橡木暖、窗外有细节",
+      "energy": 4,
+      "cover": 13
+    },
+    {
+      "name": "卧室浴室",
+      "start": 51,
+      "end": 64,
+      "color": "#0f766e",
+      "purpose": "安静舒适的私密空间",
+      "emotion": "安静 · 放松",
+      "grade": "柔和干净；台灯暖、大理石和金色龙头有光泽",
+      "energy": 3,
+      "cover": 27
+    },
+    {
+      "name": "高潮 · 地下室",
+      "start": 64,
+      "end": 76,
+      "color": "#7e22ce",
+      "purpose": "最有个性的空间，落在音乐高潮",
+      "emotion": "惊喜 · 个性",
+      "grade": "颜色最饱满：绿墙深、豹纹清楚、台灯白",
+      "energy": 5,
+      "cover": 38
+    },
+    {
+      "name": "回落 · 后院",
+      "start": 76,
+      "end": 84,
+      "color": "#15803d",
+      "purpose": "生活方式，户外延伸",
+      "emotion": "惬意 · 放松",
+      "grade": "鲜绿、木栅栏暖、天空有层次",
+      "energy": 3,
+      "cover": 41
+    },
+    {
+      "name": "收尾",
+      "start": 84,
+      "end": 90,
+      "color": "#a16207",
+      "purpose": "回到正面，留下红枫记忆点",
+      "emotion": "留恋 · 回味",
+      "grade": "回暖、红枫定格、慢慢淡出",
+      "energy": 1,
+      "cover": 44
+    }
+  ],
+  "energy_curve": [
+    [
+      0,
+      2
+    ],
+    [
+      3,
+      2
+    ],
+    [
+      7,
+      2.5
+    ],
+    [
+      12,
+      3
+    ],
+    [
+      24,
+      3
+    ],
+    [
+      27,
+      3.5
+    ],
+    [
+      37,
+      4.2
+    ],
+    [
+      40,
+      4.4
+    ],
+    [
+      51,
+      3.6
+    ],
+    [
+      58,
+      3.2
+    ],
+    [
+      63,
+      3
+    ],
+    [
+      64.5,
+      4.6
+    ],
+    [
+      71.5,
+      5
+    ],
+    [
+      74,
+      4.6
+    ],
+    [
+      76,
+      3.6
+    ],
+    [
+      84,
+      2.2
+    ],
+    [
+      87,
+      1.6
+    ],
+    [
+      90,
+      1
+    ]
+  ],
+  "music": {
+    "name": "Yours to Own – Instrumental · Louis Island（Artlist）",
+    "parts": [
+      {
+        "name": "前奏",
+        "start": 0,
+        "end": 15,
+        "level": 1
+      },
+      {
+        "name": "渐起",
+        "start": 15,
+        "end": 33,
+        "level": 2
+      },
+      {
+        "name": "主歌",
+        "start": 33,
+        "end": 60,
+        "level": 3
+      },
+      {
+        "name": "回落",
+        "start": 60,
+        "end": 63,
+        "level": 1.5
+      },
+      {
+        "name": "高潮",
+        "start": 63,
+        "end": 87,
+        "level": 4
+      },
+      {
+        "name": "淡出",
+        "start": 87,
+        "end": 90,
+        "level": 1
+      }
+    ],
+    "gradient": {
+      "code": "",
+      "name": "",
+      "from": "#94a3b8",
+      "to": "#94a3b8"
+    }
+  },
+  "techniques": [
+    {
+      "name": "淡入",
+      "start": 0,
+      "end": 0.3
+    },
+    {
+      "name": "白框",
+      "start": 12,
+      "end": 16
+    },
+    {
+      "name": "TEC-02 三竖条",
+      "start": 37,
+      "end": 40
+    },
+    {
+      "name": "白框",
+      "start": 55,
+      "end": 58
+    },
+    {
+      "name": "横扫转场",
+      "start": 63.8,
+      "end": 64.3
+    },
+    {
+      "name": "TEC-04 台灯抠图",
+      "start": 71.5,
+      "end": 72
+    },
+    {
+      "name": "长停淡出",
+      "start": 84,
+      "end": 90
+    }
+  ],
+  "shots_file": "case_shots.json",
+  "frames_dir": "thumbs"
+}
