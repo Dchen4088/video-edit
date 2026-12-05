@@ -7,7 +7,9 @@
 |---|---|
 | 完整工作流（8 步） | [WORKFLOW.md](WORKFLOW.md) |
 | 策划案模板（修片情绪 · 蓄势 · 分镜一张表） | [brief/brief_template.md](brief/brief_template.md) |
-| domn agent 定义 | [agent/domn.md](agent/domn.md) |
+| domn agent 定义（Claude Code） | [agent/domn.md](agent/domn.md) |
+| 通用 agent 指令（Codex / 其他工具自动读取） | [AGENTS.md](AGENTS.md) |
+| ChatGPT 项目 / 自定义 GPT 指令 | [chatgpt/INSTRUCTIONS.md](chatgpt/INSTRUCTIONS.md) |
 | 经验总结（每次任务后更新） | [LESSONS.md](LESSONS.md) |
 | 脚本 | [scripts/](scripts/) |
 | 自研 LUT | [luts/](luts/) |
